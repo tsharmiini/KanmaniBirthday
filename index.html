@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Kanmani!</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Initial Button View */
+        #startContainer {
+            text-align: center;
+            z-index: 20;
+        }
+
+        #openBtn { 
+            padding: 20px 45px; 
+            font-size: 24px; 
+            font-weight: bold;
+            cursor: pointer; 
+            background: linear-gradient(45deg, #6c5ce7, #0984e3); 
+            color: white; 
+            border: none; 
+            border-radius: 50px; 
+            box-shadow: 0 10px 25px rgba(108, 92, 231, 0.3);
+            transition: 0.3s ease;
+        }
+
+        #openBtn:hover { transform: scale(1.1); }
+
+        /* Surprise Layout (Split Screen) */
+        #surpriseContent {
+            display: none;
+            width: 95%;
+            max-width: 1100px;
+            height: 85vh;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            animation: fadeIn 1.2s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Video on the Left */
+        .video-container {
+            flex: 0 0 320px; /* Fixed width for the portrait video */
+            height: 560px;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+            border: 8px solid white;
+            background: #000;
+        }
+
+        #bgVideo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Message Box on the Right */
+        .message-box {
+            flex: 1;
+            max-height: 560px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            overflow-y: auto; /* Allows scrolling for the long message */
+            text-align: left;
+        }
+
+        /* Custom Scrollbar for the message */
+        .message-box::-webkit-scrollbar { width: 6px; }
+        .message-box::-webkit-scrollbar-thumb { background: #6c5ce7; border-radius: 10px; }
+
+        h2 { 
+            color: #6c5ce7; 
+            margin: 0 0 20px 0; 
+            font-size: 32px; 
+        }
+
+        .wish-text { 
+            color: #444; 
+            font-size: 18px; 
+            line-height: 1.8;
+            white-space: pre-line; /* Keeps your paragraph spacing */
+        }
+
+        .footer-note {
+            margin-top: 30px;
+            font-weight: bold;
+            color: #0984e3;
+            font-size: 20px;
+        }
+
+        /* Mobile View */
+        @media (max-width: 850px) {
+            #surpriseContent {
+                flex-direction: column;
+                overflow-y: auto;
+                height: 95vh;
+                padding-top: 20px;
+            }
+            .video-container { height: 450px; flex: 0 0 280px; }
+            .message-box { width: 90%; margin-bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="startContainer">
+        <button id="openBtn">🎁 ithee click panne katte!!</button>
+    </div>
+
+    <div id="surpriseContent">
+        <div class="video-container">
+            <video loop playsinline id="bgVideo">
+                <source src="birthday_video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="message-box">
+            <h2>Happy Birthday Kanmani Aunty! 🎉</h2>
+            <div class="wish-text">
+                You’ve turned 30 already… don’t rush into marriage okay ah Katte? Appero naaa end up feeling lonely 😁 No matter how many new people hooooomannnssss you meet, don’t ever forget this Sham here…🥲
+
+                From you chinneh pilleh until now, I dont know yenna Kanmani gone through, but I have heard pichi pichi from others. Still, seeing you now, building the life you’ve venonuu irunthethuuu I feel so happy. Vartheyeee varuleh how proud I am of Kanmani 🫶🏽
+
+                Naaa always wanted to celebrate your achievements but this year time is not cooperating with me…mannichu for that. No matter what happensssss all I want is for my Kanmani to always be happy ❤️
+
+                Keep achieving more in life and never vithukudhukuran what is meant for you, no matter who comes un valiyil 💪
+
+                When I stayed at your house..I was like “ithuu unmehyaleh kanmani’ya nu? Irunthe I was shocked la hehehehe 😂Ana ithu your fault la coz Kanmani inthe side of Kanmani’ye yenneh paaakeh vidhuleh inthe past years la. 
+                Kanmani yellameh pannuran…inthe version of Kanmani ‘naaa rombe rasithennn rasikirennn rasithuuu kondhuuu irukirennn😍
+
+                Cheriiiii Even if it’s an old video, it’s still gold. It’s been months since we collected memories together… my 2026 gallery doesn’teven have videos with you. Kudhiye sikirethil irukum yendru nambugiren.
+
+                I hate Kanmani soooo much 😉 No matter what, #KANMANI is mine, take note 😒 
+                
+                ok athunaleh theripiyo sollureh 
+                
+                Happy birthday to you, you live in a zoo, you look like a monkey, and smell like one too. HUHUHUHUHU HAHHAHAHA
+
+                Yenneku theriyo ippeh yosipingeh thaneh naa mudhikithu whatsApp leh send pannirukehlamnuu hahahaha its ok yethavuthe vithiyasema pannuvom. Rombe vettiya iruntha ippiditha pannehnonu thonum poleh HEHEHEHEHE
+            </div>
+            <div class="footer-note">❤️ 🎉 🫂 — Sham</div>
+        </div>
+    </div>
+
+    <audio id="birthdaySong">
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const startContainer = document.getElementById("startContainer");
+        const surpriseContent = document.getElementById("surpriseContent");
+        const btn = document.getElementById("openBtn");
+        const video = document.getElementById("bgVideo");
+        const song = document.getElementById("birthdaySong");
+
+        btn.onclick = function() {
+            startContainer.style.display = "none";
+            document.body.style.background = "#f7f8fc";
+            surpriseContent.style.display = "flex";
+            video.play();
+            song.play(); 
+
+            confetti({
+                particleCount: 200,
+                spread: 120,
+                origin: { y: 0.6 },
+                colors: ['#6c5ce7', '#0984e3', '#ff7675']
+            });
+        }
+    </script>
+</body>
+</html>
